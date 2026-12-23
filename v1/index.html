@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
-<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/style.css?v=3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Vibe Interiors","telephone":"+916351087937",
 "address":{"@type":"PostalAddress","streetAddress":"A-303, Titanium City Centre, beside Aaykar Bhavan, near Shyamal Cross Road, Satellite","addressLocality":"Ahmedabad","addressRegion":"Gujarat","postalCode":"380015","addressCountry":"IN"},
@@ -40,21 +40,20 @@
 
 <main id="main">
   <section class="hero" id="top">
-    <div class="hero-photo"><img src="images/hero.jpg" width="2200" height="1238" fetchpriority="high" alt=""></div>
-    <div class="wrap hero-in">
-      <div class="hero-text">
-        <p class="eyebrow">Interior design studio, Ahmedabad</p>
-        <h1>Interiors shaped around the way you <em>live</em></h1>
-        <p class="lead">We design homes, workplaces and hospitality spaces, from the first layout to the finished room.</p>
-        <div class="actions">
-          <a class="btn" href="#work">See our work <svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
-          <a class="watch" href="#videos"><span><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></span>Watch videos</a>
-        </div>
+    <div class="wrap hero-text">
+      <h1>Interiors shaped around<br> the way you <em>live</em></h1>
+      <p class="lead">Homes, workplaces and hospitality spaces, designed in Ahmedabad for all of India.</p>
+      <div class="actions">
+        <a class="btn" href="#work">See our work <svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+        <a class="watch" href="#videos"><span><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></span>Watch videos</a>
       </div>
-      <a class="stats" href="https://maps.app.goo.gl/DS6zeEKw7mQLoXB58" target="_blank" rel="noopener">
-        <span><strong>5.0</strong>Google<br>rating</span>
-        <span><strong>36</strong>Google<br>reviews</span>
-      </a>
+    </div>
+    <div class="wrap arches" role="group" aria-label="Rooms we designed">
+      <button type="button" class="arch" data-open="1"><span class="pane"><img src="images/projects/reception.jpg" alt="" fetchpriority="high"></span><span class="name">Teak reception</span></button>
+      <button type="button" class="arch" data-open="3"><span class="pane"><img src="images/projects/blue-bedroom.jpg" alt="" fetchpriority="high"></span><span class="name">Blue and wood bedroom</span></button>
+      <button type="button" class="arch" data-open="0"><span class="pane"><img src="images/projects/floral-arch-1.jpg" alt="" fetchpriority="high"></span><span class="name">Floral arch bedroom</span></button>
+      <button type="button" class="arch" data-open="4"><span class="pane"><img src="images/projects/bathroom.jpg" alt="" fetchpriority="high"></span><span class="name">Backlit vanity</span></button>
+      <button type="button" class="arch" data-open="2"><span class="pane"><img src="images/projects/headboard-1.jpg" alt="" fetchpriority="high"></span><span class="name">Floral headboard</span></button>
     </div>
   </section>
 
@@ -177,7 +176,7 @@
   <div><img src="images/logo-dark.svg" width="1246" height="694" alt="Vibe Interiors" loading="lazy"><p>Homes, workplaces and hospitality spaces in Ahmedabad and across India.</p></div>
   <nav aria-label="Footer"><h3>Explore</h3><a href="#services">Services</a><a href="#work">Projects</a><a href="#videos">Videos</a><a href="#inquiry">Start your project</a></nav>
   <div><h3>Contact</h3><a href="tel:+916351087937">+91 63510 87937</a><a href="https://wa.me/916351087937" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/vibeinteriors.official/" target="_blank" rel="noopener">Instagram</a></div>
-  <p class="credit">Opening and review banner photos: Pexels.</p>
+  <p class="credit">Review banner photo: Pexels.</p>
 </footer>
 
 <dialog id="viewer" aria-label="Project photos">
@@ -187,6 +186,6 @@
 </dialog>
 
 <script src="js/inquiry.js"></script>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=3"></script>
 </body>
 </html>

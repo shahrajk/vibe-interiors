@@ -41,13 +41,17 @@ function showPhoto(index) {
   $('#prev').hidden = $('#next').hidden = photos.length < 2;
 }
 
+const openProject = (project) => { open.project = project; showPhoto(0); viewer.showModal(); };
+// The arched windows at the top: data-open is the project's place in the list above, starting from 0.
+document.querySelectorAll('[data-open]').forEach((arch) => arch.addEventListener('click', () => openProject(PROJECTS[arch.dataset.open])));
+
 for (const project of PROJECTS) {
   const card = make('button', { type: 'button', className: 'card' });
   card.dataset.type = project.type;
   const text = make('span', { className: 'card-text' });
   text.append(make('strong', { textContent: project.title }), make('span', { textContent: project.note }));
   card.append(make('img', { src: photoPath(project.photos[0]), alt: '', loading: 'lazy' }), text);
-  card.addEventListener('click', () => { open.project = project; showPhoto(0); viewer.showModal(); });
+  card.addEventListener('click', () => openProject(project));
   $('#projects').append(card);
 }
 $('#prev').addEventListener('click', () => showPhoto(open.index - 1));
