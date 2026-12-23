@@ -48,7 +48,7 @@ button { cursor: pointer; }
 .watch span { display: grid; place-items: center; width: 3.1rem; height: 3.1rem; border-radius: 50%; border: 1px solid #c9b299; background: var(--paper); transition: background .2s; }
 .watch:hover span { background: var(--blush); }
 .watch svg { width: .7rem; margin-left: .15rem; fill: var(--brown); }
-.arches { --tall: clamp(19rem, 100svh - 31rem, 36rem); position: relative; display: grid; grid-template-columns: 1fr 1.08fr 1.3fr 1.08fr 1fr; gap: clamp(.7rem, 1.7vw, 1.5rem); align-items: end; margin-top: clamp(1.5rem, 4vh, 2.75rem); }
+.arches { --tall: min(clamp(19rem, 100svh - 31rem, 36rem), 46vw); position: relative; display: grid; grid-template-columns: 1fr 1.08fr 1.3fr 1.08fr 1fr; gap: clamp(.7rem, 1.7vw, 1.5rem); align-items: end; margin-top: clamp(1.5rem, 4vh, 2.75rem); }
 .arch { display: grid; padding: 0; border: 0; background: none; min-width: 0; }
 .pane { height: calc(var(--tall) * var(--h)); padding: 6px; border: 1px solid #c4a583; border-bottom: 0; border-radius: 50vw 50vw 0 0; }
 .arch img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; border-radius: 50vw 50vw 0 0; transition: scale .9s cubic-bezier(.22, 1, .36, 1); }
@@ -183,6 +183,7 @@ dialog img { max-height: 82vh; width: auto; margin: auto; border-radius: 8px; }
   .row.three { grid-template-columns: 1fr; }
 
 }
+@media (max-width: 1180px) { .name { min-height: 3.6em; } }
 @media (max-width: 700px) {
   .arches { --tall: clamp(17rem, 100svh - 32rem, 24rem); grid-template-columns: 1fr 1.35fr 1fr; }
   .arch:nth-child(1), .arch:nth-child(5) { display: none; }
