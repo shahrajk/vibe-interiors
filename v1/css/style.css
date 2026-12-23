@@ -34,7 +34,7 @@ button { cursor: pointer; }
 
 .bar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 2rem; padding-block: .8rem; }
 .bar::before { content: ""; position: absolute; inset: 0 calc(50% - 50vw); background: var(--paper); z-index: -1; }
-.logo img, .foot img { width: 108px; height: auto; border-radius: 8px; }
+.logo img, .foot img { width: 118px; height: auto; }
 .bar nav { display: flex; gap: 2.25rem; margin-inline: auto; }
 .bar nav a { text-decoration: none; padding: .6rem 0; }
 .bar nav a:hover { color: var(--tan); }
