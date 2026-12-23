@@ -65,29 +65,15 @@
     line.replaceChildren(spoken, visible);
   }
 
-  /* Numbers count up when they come into view */
-  function count(element) {
-    const goal = element.dataset.count;
-    const decimals = (goal.split('.')[1] || '').length;
-    const began = performance.now();
-    const step = (now) => {
-      const part = Math.min(1, (now - began) / 1600);
-      element.textContent = (goal * (1 - (1 - part) ** 3)).toFixed(decimals);
-      if (part < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  }
-
   const seen = new IntersectionObserver((entries) => {
     for (const { isIntersecting, target } of entries) {
       if (!isIntersecting) continue;
       seen.unobserve(target);
       target.classList.add('in');
-      if (target.dataset.count && !still) count(target);
     }
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
   all('.hero [data-letters], .hero [data-rise]').forEach((element) => requestAnimationFrame(() => element.classList.add('in')));
-  all('.head, .stats > a, [data-reveal], .foot [data-letters], [data-count]').forEach((element) => seen.observe(element));
+  all('.head, [data-reveal], .foot [data-letters]').forEach((element) => seen.observe(element));
 
   /* Endless strips: a second copy follows the first so the loop has no gap */
   const running = new IntersectionObserver((entries) => {
